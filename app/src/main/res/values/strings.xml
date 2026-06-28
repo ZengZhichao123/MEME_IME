@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MemeIME</string>
+    <string name="subtype_zh_cn">中文（简体）</string>
+</resources>
